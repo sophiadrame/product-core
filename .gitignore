@@ -1,0 +1,15 @@
+target/
+*.jar
+*.war
+*.ear
+*.log
+*.backup
+*.bak
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache
+.DS_Store
